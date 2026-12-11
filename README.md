@@ -90,6 +90,13 @@ curl -X POST http://127.0.0.1:8088/v1/inspect -H "Content-Type: application/json
 | `GET /v1/audit/summary` | Decision and entity counts, human-oversight flags |
 | `GET /healthz` | Liveness |
 
+### Docker
+
+```bash
+docker build -t llm-dlp-gateway .
+docker run --rm -p 8088:8088 llm-dlp-gateway
+```
+
 ---
 
 ## Repository structure
